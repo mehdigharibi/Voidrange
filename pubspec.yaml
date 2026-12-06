@@ -1,0 +1,39 @@
+name: void_range
+description: "VOID RANGE — بازی آموزش امنیت سایبری (نسخه اولیه، آفلاین با ورود مهمان و بروزرسانی HTTP)"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # مدیریت وضعیت (مطابق معماری مرحله ۲)
+  provider: ^6.1.2
+
+  # پایگاه داده محلی
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # شبکه (فقط برای بررسی/دانلود بروزرسانی)
+  http: ^1.2.2
+
+  # ذخیره ترجیحات و نشست مهمان
+  shared_preferences: ^2.3.2
+
+  # باز کردن لینک دانلود APK در مرورگر
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/

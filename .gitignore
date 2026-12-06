@@ -1,0 +1,44 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication / coverage
+coverage/
+!coverage/lcov.info
+
+# Platform generated folders ( اجرای `flutter create .` آن‌ها را می‌سازد )
+/android/
+/ios/
+/linux/
+/macos/
+/web/
+/windows/
+
+# فایل محتوای دانلودشده از طریق بروزرسانی (در زمان اجرا در documents dir ذخیره می‌شود، نه در پروژه)
+downloaded_chapters.json
